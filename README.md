@@ -2,7 +2,7 @@
 
 This repository contains the Dortmund, Germany site data collected by the
 Federal Institute for Occupational Safety and Health (BAuA) for the MeLiDos
-field study. It is a GLC Schema 3.0.2 Data Package derived from the
+field study. It is a GLC Schema 4.0.0 Data Package derived from the
 [original MeLiDos dataset](https://github.com/MeLiDosProject/BroszioEtAl_Dataset_2025).
 
 The package entry point is `datapackage.json`. Core study, participant,
@@ -24,7 +24,7 @@ The source dataset is:
 > https://doi.org/10.5281/zenodo.18111232
 
 The refactoring converts the imported tabular RData resources to UTF-8 CSV,
-separates records by participant, and supplies GLC 3.0.2 metadata without
+separates records by participant, and supplies GLC 4.0.0 metadata without
 altering the source measurement values.
 
 ## Calibration-date note
@@ -37,7 +37,7 @@ records when those records become available.
 
 ## Validation
 
-The complete package passes GLC Schema 3.0.2 validation with validator 0.5.2.
+The complete package passes GLC Schema 4.0.0 validation with validator 0.8.0.
 Validation reports 0 errors. Its warnings identify empty cells already present
 in the source tables, including explicit rows introduced when sensor-stream
 gaps were expanded.
